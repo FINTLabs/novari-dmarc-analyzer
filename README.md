@@ -14,7 +14,7 @@ metadata:
   namespace: novari-no
 spec:
   orgId: novari.no
-  image: ghcr.io/dmarc-analyzer-net/dmarc-analyzer@sha256:c232a277c8c59bc564d4cfaba3fbad75b1bec95275cdb34e176619f278952064
+  image: ghcr.io/dmarc-analyzer-net/dmarc-analyzer@sha256:639628cf19ca496be1a2d7f221d2dc90092a4455aed9681257f1f8824c33c3a6
   imagePullPolicy: Always
   database:
     database: flais
@@ -181,7 +181,7 @@ kubectl logs job/dmarc-collector-manual -n novari-no --follow
 Container-imaget er låst til en OCI-digest slik at en eksisterende deployment ikke endres dersom `latest` flyttes til en ny versjon. Finn digesten som `latest` peker på med:
 
 ```shell
-docker buildx imagetools inspect ghcr.io/dmarc-analyzer-net/dmarc-analyzer:latest
+docker buildx imagetools inspect ghcr.io/dmarc-analyzer-net/dmarc-analyzer:latest --format '{{.Manifest.Digest}}'
 ```
 
 Bruk verdien fra `Digest` i både `kustomize/base/flais.yaml` og den lokale `compose.yml`:
