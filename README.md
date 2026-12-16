@@ -14,7 +14,7 @@ metadata:
   namespace: novari-no
 spec:
   orgId: novari.no
-  image: ghcr.io/dmarc-analyzer-net/dmarc-analyzer@sha256:639628cf19ca496be1a2d7f221d2dc90092a4455aed9681257f1f8824c33c3a6
+  image: ghcr.io/dmarc-analyzer-net/dmarc-analyzer@sha256:5b41f653c1b9b7f532bc73f24cae6b0cf0f94dd0deb65bf2550f8ca26b4c9d9b
   imagePullPolicy: Always
   database:
     database: flais
